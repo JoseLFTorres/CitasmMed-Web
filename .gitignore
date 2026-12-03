@@ -1,0 +1,2 @@
+/uploads/perfiles/*
+!/uploads/perfiles/.htaccess
